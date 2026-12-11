@@ -173,6 +173,22 @@ npm run check
 npm test
 ```
 
+If the tray popup gets stuck on a fullscreen Space, right-click the menu-bar fox
+and choose **Export Diagnostic Logs…** before quitting. The same action is in
+**Library → Preferences → Troubleshooting → Export logs…**. Note the approximate
+time it happened and whether you had just switched Spaces, woken your Mac, or
+connected a display, then share the exported JSON report when reporting the issue.
+
+Corral automatically keeps a rolling local window-event log in its user-data
+`diagnostics` folder (two files, up to 1 MiB each). It includes app/Electron/macOS
+versions, session uptime, tray/shortcut events, requested and observed popup
+state, focus, window coordinates, display geometry, Space-change notifications,
+sleep/wake events, and process memory at relevant events. Recent logs survive
+restarts and exports are never uploaded automatically. It excludes clipboard
+contents, snippets, Notes, application names, window titles, and user file paths.
+Space notifications are counted; Electron does not provide an actual Space ID
+or proof that a window is visible on the Space you are viewing.
+
 The tests use a lightweight DOM and Electron doubles. Live macOS Spaces,
 fullscreen behavior, and native appearance still need a desktop check.
 
