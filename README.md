@@ -158,48 +158,41 @@ GitHub Releases. JSON backup files stay wherever you save them.
 
 ## Development
 
-The source repository is private. In an authorized checkout, use **Node.js
-22.12 or newer**, macOS, and Apple’s command-line tools for the Swift OCR helper.
+The source repository is private. This source is the Tauri version of Corral,
+which replaces the Electron app behind the 1.3.3 download above. In an
+authorized checkout you need macOS, **Node.js 22.12 or newer**, **Rust**
+(stable, through rustup), and Apple’s command-line tools for the Swift OCR helper.
 
 ```bash
 npm ci
-npm start
+npm run dev
 ```
 
-Check JavaScript syntax and run the focused renderer, state, and window tests:
+Check JavaScript syntax, then run the UI tests (a lightweight DOM) and the Rust
+tests (storage, secrets, images, OCR, popup placement):
 
 ```bash
 npm run check
 npm test
 ```
 
-If the tray popup gets stuck on a fullscreen Space, right-click the menu-bar fox
-and choose **Export Diagnostic Logs…** before quitting. The same action is in
-**Library → Preferences → Troubleshooting → Export logs…**. Note the approximate
-time it happened and whether you had just switched Spaces, woken your Mac, or
-connected a display, then share the exported JSON report when reporting the issue.
+Live macOS behavior (Spaces, fullscreen, quick paste, native appearance) still
+needs a desktop check.
 
-Corral automatically keeps a rolling local window-event log in its user-data
-`diagnostics` folder (two files, up to 1 MiB each). It includes app/Electron/macOS
-versions, session uptime, tray/shortcut events, requested and observed popup
-state, focus, window coordinates, display geometry, Space-change notifications,
-sleep/wake events, and process memory at relevant events. Recent logs survive
-restarts and exports are never uploaded automatically. It excludes clipboard
-contents, snippets, Notes, application names, window titles, and user file paths.
-Space notifications are counted; Electron does not provide an actual Space ID
-or proof that a window is visible on the Space you are viewing.
-
-The tests use a lightweight DOM and Electron doubles. Live macOS Spaces,
-fullscreen behavior, and native appearance still need a desktop check.
+If the popup misbehaves, choose **Show Logs in Finder** from the menu-bar fox’s
+menu, note the approximate time and whether you had just switched Spaces, woken
+your Mac, or connected a display, and share the log when reporting the issue.
+Corral keeps a small rolling log in its data folder. It records events, ids,
+counts and timings, never clipboard contents, snippets, or Notes.
 
 ### Build the app
 
 ```bash
-npm run dist            # Apple Silicon DMG
-npm run dist:universal  # Universal Electron packaging target
+npm run build
 ```
 
-For local ad hoc signing, the ZIP fallback, and release publishing, see
+The app and a DMG land in `src-tauri/target/release/bundle/`. For signing,
+installing a local build, and publishing a release, see
 `PUBLISHING.md`. The public download is Apple Silicon only;
 Intel distribution also needs an Intel-compatible OCR helper.
 
@@ -225,35 +218,47 @@ a live GitHub API request. Website details are in `website/README.md`.
 
 ### Regenerate screenshots
 
-With Node 22 active in your shell, run the documentation-only capture harness:
+The capture harness renders the real popup and Library pages in headless
+Chrome with invented sample data:
 
 ```bash
-npm run screenshots
-# Equivalent:
-./node_modules/.bin/electron scripts/capture-screenshots.js
+node scripts/capture-browser-screenshots.js --social-card scripts/social-card.html
 ```
 
-If you use nvm, `nvm use 22` selects the required Node executable; you can also
-pass that installation explicitly:
-
-```bash
-env PATH="$NVM_BIN:$PATH" ./node_modules/.bin/electron scripts/capture-screenshots.js
-```
-
-The harness uses a fresh temporary profile, invented fixtures, and hidden
-offscreen windows. It does not launch the clipboard app, read clipboard data,
-or load the production preload. More options are in
-`scripts/SCREENSHOTS.md`.
+More options are in `scripts/SCREENSHOTS.md`.
 
 ### Project layout
 
 ```text
-src/          Main process, display placement, IPC, local persistence
-renderer/     Clipboard popup, Library, Preferences, themes, fox selection
-assets/       Animated fox SVGs, app icons, monochrome tray assets
-native/       Apple Vision OCR helper
-build/        SVG-to-PNG generation, signing entitlements, notarization hook
-scripts/      Website tooling and synthetic documentation captures
-docs/images/  Screenshots of the real app renderers
-website/      Public landing page and tracked release metadata
+src/            Web UI that the app’s windows load
+  popup/        Clipboard popup
+  manager/      Library and Preferences window
+  shared/       Bridge to the Rust commands, themes, fox selection
+  assets/       Fox logos, app icons, menu-bar artwork
+src-tauri/      The app itself, in Rust
+  native/       Apple Vision OCR helper, bundled with the app
+tests/          UI tests; Rust tests sit next to the code they test
+scripts/        Website tooling, screenshots, icon generation
+docs/           Screenshots, design notes, the Tauri migration plan and log
+website/        Public landing page and tracked release metadata
 ```
+
+Two patterns decide where code goes, so new files have an obvious home:
+
+- **The web UI is organized by window.** Each window has a folder with its
+  page, script and styles under one name (`popup/popup.html`, `popup.js`,
+  `popup.css`); what both windows use sits in `shared/`.
+- **The Rust app is layered**, and each layer calls only the layers below it.
+  A test (`layers_only_call_downward`) fails if code calls upward.
+
+```text
+src-tauri/src/
+  lib.rs        Start here: the layers, and startup
+  commands.rs   1. What the web UI can call (window.corral); each command calls one service
+  services/     2. What the app does, one file per feature; each owns its part of state.rs
+  domain/       3. Rules and data formats, no Tauri, unit tested
+  platform/     4. macOS, the Keychain, the log file, the Electron version's data
+```
+
+A new feature is a service (plus a command if the UI calls it). A new rule or
+format goes in `domain/`, a new system call in `platform/`.
