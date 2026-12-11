@@ -151,10 +151,11 @@ and use **Open Anyway** only if you trust the download. See
 Other published downloads are on [Corral Releases](https://github.com/Priyadharshan0903/Corral-Releases/releases).
 
 Clipboard history, snippets, and notes are stored locally at
-`~/Library/Application Support/Corral/corral-data.json`. Corral does not upload
-clipboard contents to a cloud service. Update checks read the website's public
-release feed, with GitHub's Releases API as a fallback; downloads come from
-GitHub Releases. JSON backup files stay wherever you save them.
+`~/Library/Application Support/dev.corral.tauri-proto/corral-data.json`, with
+secret snippets encrypted by a key kept in your login Keychain. Corral does not
+upload clipboard contents to a cloud service and makes no network requests;
+new versions are downloaded from GitHub Releases. JSON backup files stay
+wherever you save them.
 
 ## Development
 
