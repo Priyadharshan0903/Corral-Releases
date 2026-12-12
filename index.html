@@ -3,16 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14171b" />
+    <meta name="theme-color" content="#120b08" />
     <meta name="color-scheme" content="dark" />
     <title>Corral — Keep the image. Copy the words.</title>
-    <meta name="description" content="Keep copied screenshots and visual references close. Extract text, links and emails with on-device OCR, and open Corral beside your mouse pointer with a global shortcut." />
+    <meta name="description" content="Corral is a clipboard companion for your Mac. Keep copied screenshots close, extract their text, links and emails on your Mac, and open Corral beside your pointer with a shortcut. Version 2.0 is built with Rust and Tauri, and the download is under 3 MB." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Corral — Keep the image. Copy the words." />
-    <meta property="og:description" content="Copied images, on-device text extraction, and a clipboard popup right beside your mouse pointer. A small companion for your Mac." />
+    <meta property="og:description" content="Copied images, on-device text extraction, and a clipboard popup right beside your pointer. Corral 2.0 is built with Rust and Tauri, and the download is under 3 MB." />
     <link rel="canonical" href="https://Priyadharshan0903.github.io/Corral-Releases/" />
     <meta property="og:url" content="https://Priyadharshan0903.github.io/Corral-Releases/" />
     <meta property="og:image" content="https://Priyadharshan0903.github.io/Corral-Releases/assets/social-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Corral 2.0: Keep the image. Copy the words. The Corral popup, with Ferris the Rust crab on top." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
@@ -31,112 +34,136 @@
         <a href="#images">Images &amp; OCR</a>
         <a href="#library">The Library</a>
         <a href="#install">Get settled</a>
-        <a class="nav-download" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v1.3.6/Corral-1.3.6-arm64.dmg" data-download>Download <span aria-hidden="true">↗</span></a>
+        <a class="nav-download" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>Download <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero wrap" id="top" aria-labelledby="heroTitle">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="small-dot" aria-hidden="true"></span> macOS clipboard companion</p>
           <h1 id="heroTitle">Keep the image.<br />Copy the <em>words.</em></h1>
-          <p class="hero-description">Screenshots, design references, that useful bit of documentation. Keep copied images close, and turn the text inside them into something you can paste. All on your Mac.</p>
-          <p class="hero-shortcut">Press <kbd>⌘ ⇧ E</kbd>. Corral opens beside your mouse pointer, from whichever app you’re in.</p>
+          <p class="hero-description">Corral is a clipboard companion for your Mac. It keeps copied screenshots and references close, and turns the text inside them into something you can paste.</p>
           <div class="hero-actions">
-            <a class="download-button" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v1.3.6/Corral-1.3.6-arm64.dmg" data-download>
+            <a class="download-button" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" /></svg>
-              <span>Download DMG for Mac</span>
+              <span>Download for Mac</span>
             </a>
-            <a class="quiet-link" href="#images">See images &amp; OCR <span aria-hidden="true">↓</span></a>
+            <a class="quiet-link" href="#images">See what it does <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="download-caption">Apple Silicon · unsigned app</p>
-          <p class="shortcut-caption">Set E in Preferences. Fresh installs start with ⌘⇧R.</p>
-          <p class="release-caption"><span data-version>v1.3.6</span><span class="release-size" data-download-size>115 MB</span><span data-download-format>DMG download</span></p>
+          <p class="release-caption">Corral <span data-version>v2.0.0</span> for Apple Silicon Macs on macOS 13 or later. <span class="release-size" data-download-size>2.7 MB</span> <span data-download-format>DMG download</span>.</p>
         </div>
 
         <div class="hero-composition">
           <div class="fox-note" aria-hidden="true"><img src="assets/logo.svg" width="90" height="90" alt="" /><span>A small companion.</span></div>
           <figure class="hero-window">
-            <img src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="Corral’s clipboard popup, showing saved snippet names." fetchpriority="high" />
+            <span class="perch perch-home" data-perch aria-hidden="true"><svg class="ferris-art" viewBox="0 0 96 64" width="72" height="48" focusable="false"><g class="f-legs-l" fill="none" stroke="#a6553c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 44 14 47 10 55" /><path d="M26 47 19 53 18 60" /><path d="M31 49 27 56 28 61" /></g><g class="f-legs-r" fill="none" stroke="#a6553c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M73 44 82 47 86 55" /><path d="M70 47 77 53 78 60" /><path d="M65 49 69 56 68 61" /></g><g class="f-claw-l"><path d="M24 37Q14 35 12 26" fill="none" stroke="#cf6c48" stroke-width="5" stroke-linecap="round" /><path d="M11 26C4 26 1 19 3 13 4 10 6 8 8 7l2.5 7L14 6.5c4 1.5 6 6.5 5 11.5-1 5-4 8-8 8Z" fill="#cf6c48" /><path d="M4.5 19.5C6.5 24 13 25.5 17.5 22 15.5 26.5 7 27.5 4.5 19.5Z" fill="#a6553c" /><circle cx="7.7" cy="9.4" r="1.5" fill="#f8eadb" /><circle cx="14.4" cy="9" r="1.5" fill="#f8eadb" /></g><g class="f-claw-r"><path d="M72 37Q82 35 84 26" fill="none" stroke="#cf6c48" stroke-width="5" stroke-linecap="round" /><path d="M85 26C92 26 95 19 93 13 92 10 90 8 88 7l-2.5 7L82 6.5c-4 1.5-6 6.5-5 11.5 1 5 4 8 8 8Z" fill="#cf6c48" /><path d="M91.5 19.5C89.5 24 83 25.5 78.5 22 80.5 26.5 89 27.5 91.5 19.5Z" fill="#a6553c" /><circle cx="88.3" cy="9.4" r="1.5" fill="#f8eadb" /><circle cx="81.6" cy="9" r="1.5" fill="#f8eadb" /></g><path d="M18 40C16 28 24 18 34 16Q37 10.5 41 14Q44 7.5 48 11.5Q52 7.5 55 14Q59 10.5 62 16C72 18 80 28 78 40C77 48 64 52 48 52 32 52 19 48 18 40Z" fill="#cf6c48" /><path d="M19 41C22 48 34 52 48 52S74 48 77 41C70 45.5 60 47.5 48 47.5S26 45.5 19 41Z" fill="#a6553c" /><path d="M26 25Q29 19.5 35 19" fill="none" stroke="#e48d66" stroke-width="2.2" stroke-linecap="round" /><ellipse cx="28.5" cy="33" rx="2.4" ry="1.6" fill="#a6553c" /><ellipse cx="67.5" cy="33" rx="2.4" ry="1.6" fill="#a6553c" /><path d="M36 34Q48 29.5 60 34Q57.5 44 48 45 38.5 44 36 34Z" fill="#f8eadb" /><g class="f-eyes"><ellipse cx="40" cy="28" rx="3.3" ry="3.7" fill="#252a2d" /><ellipse cx="56" cy="28" rx="3.3" ry="3.7" fill="#252a2d" /><circle cx="41.2" cy="26.6" r="1.1" fill="#f8eadb" /><circle cx="57.2" cy="26.6" r="1.1" fill="#f8eadb" /></g><path d="M45 38.5Q48 41 51 38.5" fill="none" stroke="#252a2d" stroke-width="1.7" stroke-linecap="round" /></svg></span>
+            <svg class="hero-cursor" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 2v18l5-5 3.5 7 3-1.4-3.4-6.8H20Z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round" /></svg>
+            <span class="popup-frame">
+              <img src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="Corral’s clipboard popup, showing saved snippet names." fetchpriority="high" />
+              <!-- Ferris drops a copy of the headline's last word in here: the list moves down a row and the new item appears on top. -->
+              <img class="popup-list" src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="" aria-hidden="true" />
+              <span class="popup-new" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4.5 5h15M12 5v14M8.5 19h7" /></svg><span class="popup-new-title">words.</span><span class="popup-new-meta">Text · now</span></span>
+              <span class="popup-count popup-count-saved" aria-hidden="true">9</span>
+              <span class="popup-count popup-count-items" aria-hidden="true">9</span>
+            </span>
             <figcaption><span class="caption-rule" aria-hidden="true"></span>Right beside your pointer.</figcaption>
           </figure>
           <div class="shortcut-note"><span class="shortcut-keys" aria-label="Command Shift E"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>E</kbd></span><span>Wherever you’re working.</span></div>
+          <div class="screenshot-controls" data-appearance-switch hidden>
+            <span>Same little home. Two appearances.</span>
+            <div class="appearance-switch" role="group" aria-label="Appearance shown in app screenshots">
+              <button type="button" data-appearance="light" aria-pressed="false"><span class="appearance-dot light-dot" aria-hidden="true"></span>Light</button>
+              <button type="button" data-appearance="dark" aria-pressed="true"><span class="appearance-dot dark-dot" aria-hidden="true"></span>Dark</button>
+            </div>
+            <span class="sr-only" id="appearanceAnnouncement" role="status" aria-live="polite"></span>
+          </div>
         </div>
       </section>
 
-      <div class="screenshot-controls wrap" data-appearance-switch hidden>
-        <span>Same little home. Two appearances.</span>
-        <div class="appearance-switch" role="group" aria-label="Appearance shown in app screenshots">
-          <button type="button" data-appearance="light" aria-pressed="false"><span class="appearance-dot light-dot" aria-hidden="true"></span>Light</button>
-          <button type="button" data-appearance="dark" aria-pressed="true"><span class="appearance-dot dark-dot" aria-hidden="true"></span>Dark</button>
-        </div>
-        <span class="sr-only" id="appearanceAnnouncement" role="status" aria-live="polite"></span>
+      <div class="hero-notes wrap">
+        <p class="hero-shortcut"><span class="shortcut-keys" aria-label="Command Shift E"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>E</kbd></span><span>opens Corral beside your mouse pointer, in whichever app you’re using.<small>New installs start with ⌘⇧R. Pick E in Preferences.</small></span></p>
+        <p class="rust-note">Built with <a href="https://tauri.app/">Tauri</a>, a Rust framework that uses your Mac’s own web view instead of bundling a browser. That’s how Corral 2.0 got <strong>under 3&nbsp;MB</strong>, down from 115&nbsp;MB. The crab is Ferris, Rust’s unofficial mascot.</p>
+        <p class="upgrade-note"><strong>Coming from Corral 1.x?</strong> Version 2.0 copies your snippets, history and notes on first launch and leaves the old copy untouched. It also skips anything a password manager marks as concealed.</p>
       </div>
 
       <section class="image-section wrap" id="images" aria-labelledby="imageTitle">
-        <div class="section-intro reveal">
+        <div class="section-intro reveal-children">
           <div><p class="section-number">01 / Images with more to give</p><h2 id="imageTitle">Keep the reference.<br />Use what’s inside.</h2></div>
-          <p>A screenshot from a teammate. A UI you want to revisit. A link trapped in an image. Find copied images in Corral, copy them again, or open them in OCR to extract their text.</p>
+          <p>A screenshot from a teammate. A UI you want to revisit. A link trapped in an image. Find copied images in Corral, copy them again, or extract their text with one click.</p>
         </div>
-        <div class="ocr-example reveal" aria-label="Illustrative example of an image and its extracted text">
+        <div class="ocr-example reveal" aria-label="Illustrative example of an image and its extracted text"><span class="perch perch-right" data-perch aria-hidden="true"></span>
           <figure class="reference-example">
             <figcaption><span class="example-label">Copied image</span><span>Example content</span></figcaption>
-            <img src="assets/reference-card.svg" width="560" height="400" loading="lazy" alt="An illustrative Kubernetes reference image containing kubectl get pods -A, a documentation URL, and an example email address." />
+            <span class="scan-frame"><img src="assets/reference-card.svg" width="560" height="400" loading="lazy" alt="An illustrative Kubernetes reference image containing kubectl get pods -A, a documentation URL, and an example email address." /><i class="scan-line" aria-hidden="true"></i></span>
           </figure>
           <span class="ocr-arrow" aria-hidden="true">→</span>
           <div class="extraction-example">
             <p class="example-label">Text you can use</p>
-            <pre><code>Cluster overview
-kubectl get pods -A
+            <pre><code><span class="ocr-line" style="--i: 0">Cluster overview</span>
+<span class="ocr-line" style="--i: 1">kubectl get pods -A</span>
 
-Documentation
-https://example.com/docs
+<span class="ocr-line" style="--i: 3">Documentation</span>
+<span class="ocr-line" style="--i: 4">https://example.com/docs</span>
 
-Contact
-hello@example.com</code></pre>
+<span class="ocr-line" style="--i: 6">Contact</span>
+<span class="ocr-line" style="--i: 7">hello@example.com</span></code></pre>
             <p class="example-label detected-label">Detected values</p>
             <ul class="detected-examples" aria-label="Example values Corral can surface for copying"><li>https://example.com/docs</li><li>hello@example.com</li></ul>
             <p class="example-caption">In Corral, copy all the recognized text or just a detected value.</p>
           </div>
         </div>
-        <dl class="image-benefits reveal">
+        <dl class="image-benefits reveal-children">
           <div><dt>Your visual references, close by</dt><dd>Browse copied screenshots and images in the Images tab. Select one to put it back on your clipboard.</dd></div>
-          <div><dt>Text extraction on your Mac</dt><dd>Apple Vision recognizes text when you open an image in OCR. Your image isn’t sent to an OCR service.</dd></div>
+          <div><dt>Text extraction on your Mac</dt><dd>Apple Vision recognizes text when you choose Extract text. Your image isn’t sent to an OCR service.</dd></div>
           <div><dt>The useful details, ready to copy</dt><dd>Copy detected links, emails, phone numbers, dates, amounts, and numeric codes. Search recognized text after extraction.</dd></div>
         </dl>
       </section>
 
-      <section class="flow-section" id="features" aria-labelledby="flowTitle">
-        <div class="wrap flow-layout reveal">
-          <div>
-            <p class="section-number">02 / A shortcut that comes to you</p>
-            <h2 id="flowTitle">Your mouse points.<br />Corral follows.</h2>
-          </div>
+      <section class="flow-section" id="features" aria-labelledby="flowTitle" data-stage="open">
+        <div class="flow-stage wrap">
           <div class="flow-copy">
-            <p>Editing code, browsing documentation, or checking a design? Press <kbd>⌘ ⇧ E</kbd> to open Corral beside your mouse pointer in your current app. Your clipboard comes to where you’re working.</p>
-            <div class="menu-bar-example" role="img" aria-label="Illustrative macOS menu bar with the Corral fox icon">
-              <span>Finder</span><span class="menu-bar-space"></span><img src="assets/trayTemplate.png" width="20" height="20" alt="" /><span aria-hidden="true">⌕</span><span>12:34</span>
-            </div>
-            <p class="tray-description">Corral lives quietly in your menu bar, with no Dock icon. Click the fox to open your clipboard under the tray icon, or right-click for Library, Preferences, and Quit.</p>
-            <div class="flow-sequence" aria-label="Copy, find in Corral, then paste">
-              <span>Copy</span><span class="flow-arrow" aria-hidden="true">↗</span><span>Find</span><span class="flow-arrow" aria-hidden="true">↗</span><span>Paste</span>
-            </div>
-            <p class="small-copy">Choose E in Preferences to use <kbd>⌘ ⇧ E</kbd>, or pick your own letter. The default is <kbd>⌘ ⇧ R</kbd>.</p>
+            <p class="section-number reveal">02 / A shortcut that comes to you</p>
+            <h2 id="flowTitle" class="reveal">Your mouse points.<br />Corral follows.</h2>
+            <p class="flow-lede reveal">Editing code, browsing documentation, or checking a design? Press <kbd>⌘ ⇧ E</kbd> to open Corral beside your mouse pointer in your current app. Your clipboard comes to where you’re working.</p>
+            <ol class="flow-steps reveal">
+              <li data-step="press"><span>Press <kbd>⌘ ⇧ E</kbd></span><b>In any app</b></li>
+              <li data-step="open"><span>Corral opens</span><b>Beside your pointer</b></li>
+              <li data-step="pick"><span>Pick an item</span><b>Return copies it</b></li>
+              <li data-step="paste"><span>Paste it</span><b>Or let Quick Paste do it</b></li>
+              <li data-step="tray"><span>Or click the fox</span><b>In the menu bar</b></li>
+            </ol>
+            <p class="tray-description reveal">Corral lives quietly in your menu bar, with no Dock icon. Click the fox to open your clipboard under the tray icon, or right-click for Library, Preferences, and Quit.</p>
+            <p class="small-copy reveal">Choose E in Preferences to use <kbd>⌘ ⇧ E</kbd>, or pick your own letter. The default is <kbd>⌘ ⇧ R</kbd>.</p>
           </div>
+          <figure class="mac-screen reveal" aria-hidden="true"><span class="perch perch-left" data-perch aria-hidden="true"></span>
+            <div class="mac-bar"><b>Terminal</b><span>Shell</span><span>Edit</span><span>View</span><span>Window</span><i class="mac-space"></i><img class="mac-tray" src="assets/trayTemplate.png" width="20" height="20" alt="" /><span>12:34</span></div>
+            <div class="mac-terminal">
+              <div class="mac-title"><i></i><i></i><i></i><span>platform — zsh</span></div>
+              <pre><span>~ % cd platform</span>
+<span>platform % git pull</span>
+<span class="mac-dim">Already up to date.</span>
+<span>platform % <span class="mac-paste">kubectl get pods -A</span><i class="mac-caret"></i></span></pre>
+            </div>
+            <div class="mac-keys"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>E</kbd></div>
+            <div class="mac-popup"><img src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="" loading="lazy" /><i class="mac-pick"></i></div>
+            <i class="mac-ring"></i>
+            <svg class="mac-cursor" viewBox="0 0 24 24" width="22" height="22"><path d="M5 2v18l5-5 3.5 7 3-1.4-3.4-6.8H20Z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round" /></svg>
+            <figcaption class="mac-caption">Corral opens right beside your pointer.</figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="library-section wrap" id="library" aria-labelledby="libraryTitle">
-        <div class="section-intro reveal">
+        <div class="section-intro reveal-children">
           <div><p class="section-number">03 / A few things worth keeping</p><h2 id="libraryTitle">Give the useful<br />bits a name.</h2></div>
           <p>That kubectl command you always look up. A local port forward. A reply you’ve written a hundred times. Save it once, and find it by a name that makes sense to you.</p>
         </div>
-        <figure class="wide-screenshot reveal">
+        <figure class="wide-screenshot reveal"><span class="perch perch-right" data-perch aria-hidden="true"></span>
           <img src="assets/screenshots/library-dark.png" data-screenshot="library" data-light-src="assets/screenshots/library-light.png" data-dark-src="assets/screenshots/library-dark.png" width="1840" height="1320" loading="lazy" alt="Corral Library with named snippets on the left and a snippet editor in the right sidebar." />
           <figcaption><span>Saved names in the tray.</span><span>Full contents in the Library.</span></figcaption>
         </figure>
         <div class="library-footnote reveal"><span class="handwritten-mark" aria-hidden="true">↳</span><p>Read and search saved contents here. In the menu-bar popup, only your saved names are shown.</p></div>
-        <dl class="snippet-examples reveal" aria-label="Example Kubernetes snippets you can save">
+        <dl class="snippet-examples reveal-children" aria-label="Example Kubernetes snippets you can save">
           <div><dt>Cluster overview</dt><dd><code>kubectl get pods -A</code></dd></div>
           <div><dt>Follow API logs</dt><dd><code>kubectl logs -f deployment/api</code></dd></div>
           <div><dt>Local port forward</dt><dd><code>kubectl port-forward service/api 8080:80</code></dd></div>
@@ -145,14 +172,14 @@ hello@example.com</code></pre>
 
       <section class="notes-section" aria-labelledby="notesTitle">
         <div class="wrap notes-layout">
-          <div class="notes-copy reveal">
+          <div class="notes-copy reveal-children">
             <p class="section-number">04 / Somewhere for a passing thought</p>
             <h2 id="notesTitle">A blank page.<br />A little breathing room.</h2>
             <p>A thought, a checklist, a bit of text you’re still working on. Notes gives it an open writing space and saves as you type.</p>
             <p class="small-copy">Plain text. A word count. One click to copy your note.</p>
             <span class="notes-signoff">Leave it here. Come back when you’re ready.</span>
           </div>
-          <figure class="notes-screenshot reveal">
+          <figure class="notes-screenshot reveal"><span class="perch perch-left" data-perch aria-hidden="true"></span>
             <img src="assets/screenshots/notes-dark.png" width="880" height="1200" loading="lazy" alt="Corral Notes in dark appearance: a borderless writing area, Copy note button, word count and save status." />
             <figcaption>A place to put it down.</figcaption>
           </figure>
@@ -161,16 +188,17 @@ hello@example.com</code></pre>
 
       <section class="tools-section wrap" aria-labelledby="toolsTitle">
         <div class="tools-layout">
-          <div class="tools-copy reveal">
-            <p class="section-number">05 / The small, helpful details</p>
-            <h2 id="toolsTitle">For the everyday.<br />And the slightly nerdy.</h2>
-            <dl class="tools-list">
+          <div class="tools-copy">
+            <p class="section-number reveal">05 / The small, helpful details</p>
+            <h2 id="toolsTitle" class="reveal">For the everyday.<br />And the slightly nerdy.</h2>
+            <dl class="tools-list reveal-children">
               <div><dt>Commands, links &amp; little bits of code</dt><dd>Search your history, use the filters, or reach the first nine items with <kbd>⌘ 1</kbd> through <kbd>⌘ 9</kbd>.</dd></div>
+              <div><dt>Secrets, kept secret</dt><dd>Save passwords and tokens as secret snippets: encrypted with a key in your Keychain, hidden in the app, and cleared from the clipboard 45 seconds after copying.</dd></div>
               <div><dt>Named snippets &amp; local backups</dt><dd>Keep frequently pasted text in the Library. Import a text file, or export a JSON backup to keep a copy of your data.</dd></div>
               <div><dt>Your Mac, your preferences</dt><dd>Choose light, dark or system appearance. Set your shortcut, pick a fox, and keep a local backup.</dd></div>
             </dl>
           </div>
-          <figure class="preferences-screenshot reveal">
+          <figure class="preferences-screenshot reveal"><span class="perch perch-right" data-perch aria-hidden="true"></span>
             <img src="assets/screenshots/preferences-dark.png" data-screenshot="preferences" data-light-src="assets/screenshots/preferences-light.png" data-dark-src="assets/screenshots/preferences-dark.png" width="1840" height="1320" loading="lazy" alt="Corral Preferences alongside the snippet list, with shortcut, appearance and fox logo controls." />
             <figcaption>Your Library and Preferences, side by side.</figcaption>
           </figure>
@@ -181,37 +209,72 @@ hello@example.com</code></pre>
         <div class="wrap">
           <div class="install-heading reveal"><p class="section-number">06 / Welcome in</p><h2 id="installTitle">Make yourself at home.</h2></div>
           <div class="install-layout">
-            <ol class="install-steps reveal">
-              <li><span class="step-number" aria-hidden="true">01</span><div><h3>Download Corral.</h3><p>An Apple Silicon DMG for your Mac.</p><a class="inline-download" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v1.3.6/Corral-1.3.6-arm64.dmg" data-download>Get <span data-version>v1.3.6</span> <span aria-hidden="true">↗</span></a></div></li>
+            <ol class="install-steps reveal-children">
+              <li><span class="step-number" aria-hidden="true">01</span><div><h3>Download Corral.</h3><p>An Apple Silicon DMG for your Mac.</p><a class="inline-download" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>Get <span data-version>v2.0.0</span> <span aria-hidden="true">↗</span></a></div></li>
               <li data-install-step="open"><span class="step-number" aria-hidden="true">02</span><div><h3 data-install-action>Open the disk image.</h3><p data-install-detail>Open the DMG and drag Corral.app into the Applications folder.</p><p>If your work Mac asks for approval, use your organization’s privilege-management tool.</p></div></li>
               <li><span class="step-number" aria-hidden="true">03</span><div><h3>Set your shortcut.</h3><p>Open Corral and look for the fox in your menu bar. Choose E in Preferences for <kbd>⌘ ⇧ E</kbd>. Fresh installs use <kbd>⌘ ⇧ R</kbd>.</p></div></li>
             </ol>
-            <div class="faq reveal" aria-label="A few things to know">
+            <div class="faq reveal-children" aria-label="A few things to know"><span class="perch perch-right" data-perch aria-hidden="true"></span>
               <details><summary>Where does Corral live?<span aria-hidden="true">＋</span></summary><p>Corral runs in the background and lives in the macOS menu bar. Click its fox to open the tray popup. The global shortcut opens it beside your pointer; the Library is a separate window for snippets and Preferences.</p></details>
-              <details><summary>How do I extract text from an image?<span aria-hidden="true">＋</span></summary><p>Copy an image or screenshot, open Corral, and select the OCR tab. Open the image to run text recognition on your Mac. Use Copy all for the full text, or click a detected value to copy just a link, email, or other detail.</p></details>
-              <details><summary>Will it work on my Mac?<span aria-hidden="true">＋</span></summary><p>The download offered here is for Apple Silicon Macs. Check “About This Mac” for an Apple M-series chip.</p></details>
+              <details><summary>How do I extract text from an image?<span aria-hidden="true">＋</span></summary><p>Copy an image or screenshot, open Corral, and click Extract text on the image, or select it and press <kbd>⌘ E</kbd>. Text recognition runs on your Mac. Use Copy all for the full text, or click a detected value to copy just a link, email, or other detail.</p></details>
+              <details><summary>Will it work on my Mac?<span aria-hidden="true">＋</span></summary><p>Corral needs an Apple Silicon Mac with macOS 13 or later. Check “About This Mac” for an Apple M-series chip and your macOS version.</p></details>
+              <details><summary>How do I update Corral?<span aria-hidden="true">＋</span></summary><p>Download the new DMG from this page and replace Corral in your Applications folder. Your snippets, history and Notes stay where they are. Coming from Corral 1.x? Your data is copied over on first launch, and the old copy is left untouched.</p></details>
               <details><summary>Why might macOS show a warning?<span aria-hidden="true">＋</span></summary><p>The current build isn’t signed with an Apple Developer ID or notarized by Apple. If macOS blocks the first launch, review the warning in System Settings → Privacy &amp; Security and use Open Anyway for the copy you downloaded from the <a href="https://github.com/Priyadharshan0903/Corral-Releases/releases/latest">official release page</a>. See <a href="https://support.apple.com/en-us/102445">Apple’s opening-apps guide</a> for the steps.</p></details>
-              <details><summary>Where does my clipboard go?<span aria-hidden="true">＋</span></summary><p>Clipboard history, saved snippets and Notes stay on your Mac. Image text extraction uses Apple Vision. Corral also checks its public GitHub release feed for app updates.</p></details>
-              <details><summary>Can it paste straight into my app?<span aria-hidden="true">＋</span></summary><p>Turn on Quick Paste in Preferences to paste selected text into your previous app. macOS Accessibility permission is required. You can also keep the usual copy-and-paste flow.</p></details>
+              <details><summary>Where does my clipboard go?<span aria-hidden="true">＋</span></summary><p>Clipboard history, saved snippets and Notes stay on your Mac. Image text extraction uses Apple Vision. Corral makes no network requests, and it skips anything a password manager marks as concealed.</p></details>
+              <details><summary>Can it paste straight into my app?<span aria-hidden="true">＋</span></summary><p>Turn on Quick Paste in Preferences to paste selected text into your previous app. macOS Accessibility permission is required. If it keeps asking after you allow it, remove Corral from Privacy &amp; Security → Accessibility with the − button and add it again. You can also keep the usual copy-and-paste flow.</p></details>
               <details><summary>Can I keep a backup?<span aria-hidden="true">＋</span></summary><p>Yes. Export a local JSON backup from Preferences, and import it when you need it.</p></details>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="closing-section wrap reveal" aria-labelledby="closingTitle">
-        <img src="assets/logo.svg" width="92" height="92" alt="" />
-        <p class="eyebrow">A little less searching. A little more doing.</p>
-        <h2 id="closingTitle">Your next copy<br />already has a home.</h2>
-        <a class="download-button" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v1.3.6/Corral-1.3.6-arm64.dmg" data-download>Download Corral DMG <span aria-hidden="true">↗</span></a>
-        <p class="download-caption">Apple Silicon · unsigned app</p>
+      <section class="closing-section" aria-labelledby="closingTitle">
+        <div class="wrap closing-inner">
+          <div class="closing-friends" aria-hidden="true">
+            <img class="closing-fox reveal" src="assets/logo.svg" width="96" height="96" alt="" />
+            <span class="perch perch-closing" data-perch></span>
+          </div>
+          <div class="closing-copy reveal-children">
+            <p class="closing-lead">A little less searching. A little more doing.</p>
+            <h2 id="closingTitle">Your next copy<br />already has a home.</h2>
+          </div>
+          <div class="closing-action reveal-children">
+            <a class="download-button" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" /></svg>
+              <span>Download for Mac</span>
+            </a>
+            <p class="download-caption">Corral <span data-version>v2.0.0</span> for Apple Silicon Macs on macOS&nbsp;13 or later.</p>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer class="site-footer wrap">
-      <a class="brand footer-brand" href="#top"><img src="assets/logo.svg" width="29" height="29" alt="" /><span>Corral<span class="brand-period">.</span></span></a>
-      <p>A small project by <a href="https://github.com/Priyadharshan0903">Priyadharshan</a>.</p>
-      <a href="https://github.com/Priyadharshan0903/Corral-Releases/releases">Release notes <span aria-hidden="true">↗</span></a>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-about">
+          <a class="brand footer-brand" href="#top"><img src="assets/logo.svg" width="29" height="29" alt="" /><span>Corral<span class="brand-period">.</span></span></a>
+          <p>A clipboard companion for your Mac, made by <a href="https://github.com/Priyadharshan0903">Priyadharshan</a>. Your clipboard stays on your Mac.</p>
+          <p class="footer-credit">Built with <a href="https://www.rust-lang.org/">Rust</a> and <a href="https://tauri.app/">Tauri</a>. Ferris the crab is Rust’s unofficial mascot.</p>
+        </div>
+        <!-- The links are laid out like items in Corral's own popup. -->
+        <nav class="footer-list" aria-label="More about Corral">
+          <a class="footer-item" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" /></svg>
+            <span class="footer-item-title">Download Corral <span data-version>v2.0.0</span></span>
+            <span class="footer-item-meta"><span data-download-format>DMG download</span><span class="footer-size" data-download-size>2.7 MB</span></span>
+          </a>
+          <a class="footer-item" href="https://github.com/Priyadharshan0903/Corral-Releases/releases">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2" /><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" /></svg>
+            <span class="footer-item-title">Release notes</span>
+            <span class="footer-item-meta">Link · github.com</span>
+          </a>
+          <a class="footer-item" href="#install">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9" /></svg>
+            <span class="footer-item-title">Installing and FAQ</span>
+            <span class="footer-item-meta">On this page</span>
+          </a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>
