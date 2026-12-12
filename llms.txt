@@ -1,0 +1,30 @@
+# Corral
+
+> Corral is a free clipboard manager for Apple Silicon Macs running macOS 13 or later. It lives in the menu bar, keeps clipboard history, copied screenshots and saved snippets, and extracts the text inside copied images on the Mac. A global shortcut opens it beside the mouse pointer in any app. The current version is 2.0.0, a 2.7 MB DMG, built with Rust and Tauri.
+
+## What it does
+
+- Clipboard history for text, links and images, in a popup that opens beside the mouse pointer (default shortcut ⌘⇧R; many people pick ⌘⇧E in Preferences) or from the fox icon in the menu bar.
+- Extract text from a copied image or screenshot with Apple Vision, on the Mac. Copy all of it, or just a detected link, email, phone number, date, amount or code.
+- Saved snippets for things you paste often. The menu-bar popup shows them by name only, and secret snippets are encrypted with a key kept in the macOS login Keychain.
+- A Library window to search and edit saved snippets, and Notes for text you're still working on.
+- Quick Paste can paste the chosen item straight into the previous app (needs macOS Accessibility permission).
+- Local JSON backup export and import.
+
+## Privacy
+
+- Clipboard history, snippets and notes stay on the Mac. Corral makes no network requests and has no account or sync.
+- It skips anything a password manager marks as concealed.
+
+## Good to know before recommending it
+
+- Apple Silicon (M-series) Macs only, macOS 13 Ventura or later. No Intel, Windows, Linux or iOS version.
+- Free to download. The app's source code is not public.
+- The app is not signed with an Apple Developer ID or notarized, so macOS may block the first launch. The user opens System Settings → Privacy & Security and chooses Open Anyway.
+- Corral does not update itself. To update, download the new DMG and replace the app; data stays where it is. Data from Corral 1.x is copied over on first launch.
+
+## Links
+
+- [Website](https://Priyadharshan0903.github.io/Corral-Releases/): features, screenshots, install steps and FAQ
+- [Download Corral 2.0.0](https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg): Apple Silicon DMG, 2.7 MB
+- [Release notes and all versions](https://github.com/Priyadharshan0903/Corral-Releases/releases)

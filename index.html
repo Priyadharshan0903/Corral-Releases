@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#120b08" />
     <meta name="color-scheme" content="dark" />
-    <title>Corral — Keep the image. Copy the words.</title>
-    <meta name="description" content="Corral is a clipboard companion for your Mac. Keep copied screenshots close, extract their text, links and emails on your Mac, and open Corral beside your pointer with a shortcut. Version 2.0 is built with Rust and Tauri, and the download is under 3 MB." />
+    <title>Corral: a free clipboard manager for Mac with on-device OCR</title>
+    <meta name="description" content="Corral is a free clipboard manager for Mac. Keep your clipboard history and copied screenshots in the menu bar, and copy the text inside images, extracted on your Mac." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Corral — Keep the image. Copy the words." />
-    <meta property="og:description" content="Copied images, on-device text extraction, and a clipboard popup right beside your pointer. Corral 2.0 is built with Rust and Tauri, and the download is under 3 MB." />
+    <meta property="og:title" content="Corral: a free clipboard manager for Mac" />
+    <meta property="og:description" content="Keep the image. Copy the words. Clipboard history, on-device text extraction from images, and a popup right beside your pointer. Built with Rust and Tauri, under 3 MB." />
     <link rel="canonical" href="https://Priyadharshan0903.github.io/Corral-Releases/" />
     <meta property="og:url" content="https://Priyadharshan0903.github.io/Corral-Releases/" />
     <meta property="og:image" content="https://Priyadharshan0903.github.io/Corral-Releases/assets/social-card.png" />
@@ -18,6 +18,50 @@
     <meta property="og:image:alt" content="Corral 2.0: Keep the image. Copy the words. The Corral popup, with Ferris the Rust crab on top." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Corral",
+      "alternateName": "Corral clipboard manager",
+      "description": "A free clipboard manager for Mac. Corral keeps clipboard history, copied screenshots and saved snippets in the menu bar, extracts text from copied images on your Mac, and opens beside your mouse pointer with a global shortcut.",
+      "url": "https://Priyadharshan0903.github.io/Corral-Releases/",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Clipboard manager",
+      "operatingSystem": "macOS 13 or later, Apple Silicon",
+      "softwareVersion": "2.0.0",
+      "downloadUrl": "https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg",
+      "fileSize": "2.7 MB",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": "https://Priyadharshan0903.github.io/Corral-Releases/assets/icon.png",
+      "screenshot": [
+        "https://Priyadharshan0903.github.io/Corral-Releases/assets/screenshots/popup-dark.png",
+        "https://Priyadharshan0903.github.io/Corral-Releases/assets/screenshots/library-dark.png"
+      ],
+      "featureList": [
+        "Clipboard history for text, links and images",
+        "Text extraction from copied images with Apple Vision, on your Mac",
+        "Copy detected links, emails, phone numbers, dates and codes",
+        "Saved snippets, with secret snippets encrypted by a key in the macOS Keychain",
+        "Notes with a word count",
+        "A global shortcut that opens Corral beside the mouse pointer",
+        "Quick Paste into the previous app",
+        "Skips anything a password manager marks as concealed",
+        "Local JSON backup and import",
+        "No network requests"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Priyadharshan",
+        "url": "https://github.com/Priyadharshan0903"
+      }
+    }
+    </script>
     <link rel="stylesheet" href="styles.css?v=1d170b001a" />
     <script src="app.js?v=f0378a353d" defer></script>
   </head>
@@ -42,7 +86,7 @@
       <section class="hero wrap" id="top" aria-labelledby="heroTitle">
         <div class="hero-copy">
           <h1 id="heroTitle">Keep the image.<br />Copy the <em>words.</em></h1>
-          <p class="hero-description">Corral is a clipboard companion for your Mac. It keeps copied screenshots and references close, and turns the text inside them into something you can paste.</p>
+          <p class="hero-description">Corral is a free clipboard manager for your Mac. It keeps copied screenshots and references close, and turns the text inside them into something you can paste.</p>
           <div class="hero-actions">
             <a class="download-button" href="https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg" data-download>
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" /></svg>
@@ -145,7 +189,7 @@
 <span>platform % <span class="mac-paste">kubectl get pods -A</span><i class="mac-caret"></i></span></pre>
             </div>
             <div class="mac-keys"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>E</kbd></div>
-            <div class="mac-popup"><img src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="" loading="lazy" /><i class="mac-pick"></i></div>
+            <div class="mac-popup"><img src="assets/screenshots/popup-dark.png" data-screenshot="popup" data-light-src="assets/screenshots/popup-light.png" data-dark-src="assets/screenshots/popup-dark.png" width="880" height="1200" alt="Corral’s clipboard popup, open beside the mouse pointer over Terminal" loading="lazy" /><i class="mac-pick"></i></div>
             <i class="mac-ring"></i>
             <svg class="mac-cursor" viewBox="0 0 24 24" width="22" height="22"><path d="M5 2v18l5-5 3.5 7 3-1.4-3.4-6.8H20Z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round" /></svg>
             <figcaption class="mac-caption">Corral opens right beside your pointer.</figcaption>
