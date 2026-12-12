@@ -7,6 +7,7 @@
 <p align="center"><strong>Keep the image. Copy the words.</strong></p>
 
 <p align="center">
+  A free clipboard manager for your Mac.<br />
   Keep copied screenshots and visual references close. Extract their text on your Mac.<br />
   Open your clipboard beside your mouse pointer with a global shortcut.
 </p>
