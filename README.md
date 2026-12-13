@@ -176,8 +176,8 @@ menu bar; the app does not keep a Dock icon visible.
 - **Updates.** Corral does not check for updates. Download a new version from
   [Corral Releases](https://github.com/Priyadharshan0903/Corral-Releases/releases)
   and replace the app in Applications; your data stays where it is.
-- **Coming from Corral 1.x?** Your snippets, history and notes are copied on
-  first launch. The 1.x data is left untouched.
+- **Coming from Corral 1.x?** Export a backup from its Preferences before you
+  update, then import it in Corral 2 under Preferences → Backup and restore.
 
 Clipboard history, snippets, and notes are stored locally at
 `~/Library/Application Support/dev.corral.tauri-proto/corral-data.json`, with
