@@ -21,7 +21,7 @@
 - Apple Silicon (M-series) Macs only, macOS 13 Ventura or later. No Intel, Windows, Linux or iOS version.
 - Free to download. The app's source code is not public.
 - The app is not signed with an Apple Developer ID or notarized, so macOS may block the first launch. The user opens System Settings → Privacy & Security and chooses Open Anyway.
-- Corral does not update itself. To update, download the new DMG and replace the app; data stays where it is. Data from Corral 1.x is copied over on first launch.
+- Corral does not update itself. To update, download the new DMG and replace the app; data stays where it is. To move data from Corral 1.x, export a backup in 1.x and import it in Corral 2.
 
 ## Links
 
