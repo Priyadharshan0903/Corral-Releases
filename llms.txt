@@ -1,6 +1,6 @@
 # Corral
 
-> Corral is a free clipboard manager for Apple Silicon Macs running macOS 13 or later. It lives in the menu bar, keeps clipboard history, copied screenshots and saved snippets, and extracts the text inside copied images on the Mac. A global shortcut opens it beside the mouse pointer in any app. The current version is 2.0.0, a 2.7 MB DMG, built with Rust and Tauri.
+> Corral is a free clipboard manager for Apple Silicon Macs running macOS 13 or later. It lives in the menu bar, keeps clipboard history, copied screenshots and saved snippets, and extracts the text inside copied images on the Mac. A global shortcut opens it beside the mouse pointer in any app. The current version is 2.0.1, a 3.6 MB DMG, built with Rust and Tauri.
 
 ## What it does
 
@@ -26,5 +26,5 @@
 ## Links
 
 - [Website](https://Priyadharshan0903.github.io/Corral-Releases/): features, screenshots, install steps and FAQ
-- [Download Corral 2.0.0](https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.0/Corral-2.0.0-arm64.dmg): Apple Silicon DMG, 2.7 MB
+- [Download Corral 2.0.1](https://github.com/Priyadharshan0903/Corral-Releases/releases/download/v2.0.1/Corral-2.0.1-arm64.dmg): Apple Silicon DMG, 3.6 MB
 - [Release notes and all versions](https://github.com/Priyadharshan0903/Corral-Releases/releases)
